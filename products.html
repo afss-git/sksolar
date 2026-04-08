@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Solar Panels, Inverters & Batteries | SK Solar Lagos</title>
+    <meta name="description"
+        content="Shop our range of high-quality solar panels, inverters, batteries, and complete packages for Nigerian homes and businesses.">
+    <link
+        href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=DM+Sans:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navbar -->
+    <nav class="navbar">
+        <div class="container relative">
+            <a href="index.html" class="brand">
+                <svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <circle cx="12" cy="12" r="5"></circle>
+                    <line x1="12" y1="1" x2="12" y2="3"></line>
+                    <line x1="12" y1="21" x2="12" y2="23"></line>
+                    <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                    <line x1="1" y1="12" x2="3" y2="12"></line>
+                    <line x1="21" y1="12" x2="23" y2="12"></line>
+                    <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                    <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                </svg>
+                <span class="sk">SK</span> Solar
+            </a>
+
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="products.html" style="color: var(--primary);">Products</a>
+                <a href="services.html">Services</a>
+                <a href="about.html">About Us</a>
+                <a href="blog.html">Blog</a>
+                <a href="contact.html" class="btn btn-primary">Get Free Quote</a>
+            </div>
+
+            <button class="hamburger">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                    stroke-linejoin="round">
+                    <line x1="3" y1="12" x2="21" y2="12"></line>
+                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                    <line x1="3" y1="18" x2="21" y2="18"></line>
+                </svg>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Overlay & Drawer for Mobile -->
+    <div class="overlay"></div>
+    <div class="nav-drawer">
+        <button class="close-btn">&times;</button>
+        <div class="nav-links-mobile">
+            <a href="index.html">Home</a>
+            <a href="products.html" style="color: var(--primary);">Products</a>
+            <a href="services.html">Services</a>
+            <a href="about.html">About Us</a>
+            <a href="blog.html">Blog</a>
+            <a href="contact.html">Contact</a>
+            <a href="https://wa.me/2348155114430" class="btn btn-whatsapp" target="_blank">Chat with us on WhatsApp</a>
+        </div>
+    </div>
+
+    <!-- Page Hero -->
+    <header class="bg-dark bg-geometric" style="padding: 140px 0 60px 0; text-align: center;">
+        <div class="container reveal">
+            <div
+                style="color: var(--primary); font-size: 0.875rem; font-weight: 600; margin-bottom: 1rem; text-transform: uppercase; letter-spacing: 1px;">
+                <a href="index.html" class="muted" style="color: var(--gray-4);">Home</a> <span
+                    style="margin: 0 8px; color: var(--gray-4);">&rsaquo;</span> Products
+            </div>
+            <h1 style="color: var(--white); margin-bottom: 0;">Solar Products for Every Need & Budget</h1>
+        </div>
+    </header>
+
+    <!-- Filter Bar (Sticky) -->
+    <div
+        style="background: var(--white); border-bottom: 1px solid var(--gray-2); position: sticky; top: 70px; z-index: 99; padding: var(--space-sm) 0; overflow-x: auto; white-space: nowrap;">
+        <div class="container" style="display: flex; gap: var(--space-xs);">
+            <button class="btn btn-outline filter-btn active" data-category="all"
+                style="color: var(--dark); border-color: var(--gray-3); padding: 0.5rem 1rem;">All</button>
+            <button class="btn btn-outline filter-btn" data-category="panels"
+                style="color: var(--dark); border-color: var(--gray-3); padding: 0.5rem 1rem;">Solar Panels</button>
+            <button class="btn btn-outline filter-btn" data-category="inverters"
+                style="color: var(--dark); border-color: var(--gray-3); padding: 0.5rem 1rem;">Inverters</button>
+            <button class="btn btn-outline filter-btn" data-category="batteries"
+                style="color: var(--dark); border-color: var(--gray-3); padding: 0.5rem 1rem;">Batteries</button>
+            <button class="btn btn-outline filter-btn" data-category="packages"
+                style="color: var(--dark); border-color: var(--gray-3); padding: 0.5rem 1rem;">Complete
+                Packages</button>
+            <button class="btn btn-outline filter-btn" data-category="accessories"
+                style="color: var(--dark); border-color: var(--gray-3); padding: 0.5rem 1rem;">Accessories</button>
+        </div>
+    </div>
+
+    <style>
+        .filter-btn.active {
+            background-color: var(--primary);
+            color: var(--white) !important;
+            border-color: var(--primary);
+        }
+
+        .filter-btn:hover:not(.active) {
+            background-color: var(--gray-1);
+            border-color: var(--gray-4);
+        }
+
+        .product-item {
+            transition: opacity 0.3s ease;
+        }
+    </style>
+
+    <section class="section bg-gray">
+        <div class="container grid grid-cols-3 gap-md" style="position: relative;">
+
+            <!-- 1. 300W Panel -->
+            <div class="card product-card product-item reveal" data-category="panels">
+                <div style="position: relative; margin: calc(var(--space-md) * -1); margin-bottom: var(--space-md);">
+                    <img src="https://placehold.co/400x300?text=300W+Panel" alt="300W Solar Panel"
+                        style="width: 100%; height: 200px; object-fit: cover; border-radius: var(--radius-lg) var(--radius-lg) 0 0;">
+                    <span
+                        style="position: absolute; top: 1rem; left: 1rem; background: var(--primary-light); color: var(--primary); padding: 4px 12px; border-radius: 999px; font-size: 0.75rem; font-weight: 600;">Solar
+                        Panel</span>
+                </div>
+                <h3 style="font-size: 1.125rem; font-family: var(--font-heading);">Monocrystalline Panel 300W</h3>
+                <p class="muted"
+                    style="font-size: 0.875rem; -webkit-line-clamp: 2; display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden; height: 40px;">
+                    Ideal entry-level panel for small homes and apartments.</p>
+                <div style="display: flex; gap: 8px; margin-bottom: 1rem; font-size: 0.875rem;">
+                    <span
+                        style="background: var(--gray-1); padding: 4px 12px; border-radius: 4px; font-weight: 500;">300W</span>
+                    <span
+                        style="background: var(--gray-1); padding: 4px 12px; border-radius: 4px; font-weight: 500;">20.5%
+                        Eff.</span>
+                </div>
+                <div class="text-primary" style="font-size: 1.25rem; font-weight: 700; margin-bottom: 1rem;">From
+                    ₦45,000</div>
+                <button class="btn btn-whatsapp btn-full" onclick="openProductWhatsApp('Monocrystalline Panel 300W')">
+                    Buy on WhatsApp
+                </button>
+            </div>
+
+            <!-- 2. 400W Panel -->
+            <div class="card product-card product-item reveal delay-100" data-category="panels">
+                <div style="position: relative; margin: calc(var(--space-md) * -1); margin-bottom: var(--space-md);">
+                    <img src="https://placehold.co/400x300?text=400W+Panel" alt="400W Solar Panel"
+                        style="width: 100%; height: 200px; object-fit: cover; border-radius: var(--radius-lg) var(--radius-lg) 0 0;">
+                    <span
+                        style="position: absolute; top: 1rem; left: 1rem; background: var(--primary-light); color: var(--primary); padding: 4px 12px; border-radius: 999px; font-size: 0.75rem; font-weight: 600;">Solar
+                        Panel</span>
+                </div>
+                <h3 style="font-size: 1.125rem; font-family: var(--font-heading);">Monocrystalline Panel 400W</h3>
+                <p class="muted"
+                    style="font-size: 0.875rem; -webkit-line-clamp: 2; display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden; height: 40px;">
+                    Our most popular residential panel. Excellent performance for 3-4 bedroom homes.</p>
+                <div style="display: flex; gap: 8px; margin-bottom: 1rem; font-size: 0.875rem;">
+                    <span
+                        style="background: var(--gray-1); padding: 4px 12px; border-radius: 4px; font-weight: 500;">400W</span>
+                    <span
+                        style="background: var(--gray-1); padding: 4px 12px; border-radius: 4px; font-weight: 500;">21.2%
+                        Eff.</span>
+                </div>
+                <div class="text-primary" style="font-size: 1.25rem; font-weight: 700; margin-bottom: 1rem;">From
+                    ₦62,000</div>
+                <button class="btn btn-whatsapp btn-full" onclick="openProductWhatsApp('Monocrystalline Panel 400W')">
+                    Buy on WhatsApp
+                </button>
+            </div>
+
+            <!-- 3. 550W Panel -->
+            <div class="card product-card product-item reveal delay-200" data-category="panels">
+                <div style="position: relative; margin: calc(var(--space-md) * -1); margin-bottom: var(--space-md);">
+                    <img src="https://placehold.co/400x300?text=550W+Panel" alt="550W Solar Panel"
+                        style="width: 100%; height: 200px; object-fit: cover; border-radius: var(--radius-lg) var(--radius-lg) 0 0;">
+                    <span
+                        style="position: absolute; top: 1rem; left: 1rem; background: var(--primary-light); color: var(--primary); padding: 4px 12px; border-radius: 999px; font-size: 0.75rem; font-weight: 600;">Solar
+                        Panel</span>
+                    <span
+                        style="position: absolute; top: 1rem; right: 1rem; background: var(--accent); color: var(--white); padding: 4px 12px; border-radius: 999px; font-size: 0.75rem; font-weight: 600;">High
+                        Power</span>
+                </div>
+                <h3 style="font-size: 1.125rem; font-family: var(--font-heading);">High-Output Panel 550W</h3>
+                <p class="muted"
+                    style="font-size: 0.875rem; -webkit-line-clamp: 2; display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden; height: 40px;">
+                    For businesses and large homes. Maximum output per square metre.</p>
+                <div style="display: flex; gap: 8px; margin-bottom: 1rem; font-size: 0.875rem;">
+                    <span
+                        style="background: var(--gray-1); padding: 4px 12px; border-radius: 4px; font-weight: 500;">550W</span>
+                    <span
+                        style="background: var(--gray-1); padding: 4px 12px; border-radius: 4px; font-weight: 500;">22.5%
+                        Eff.</span>
+                </div>
+                <div class="text-primary" style="font-size: 1.25rem; font-weight: 700; margin-bottom: 1rem;">From
+                    ₦88,000</div>
+                <button class="btn btn-whatsapp btn-full" onclick="openProductWhatsApp('High-Output Panel 550W')">
+                    Buy on WhatsApp
+                </button>
+            </div>
+
+            <!-- 4. 1.5KVA Inverter -->
+            <div class="card product-card product-item reveal" data-category="inverters">
+                <div style="position: relative; margin: calc(var(--space-md) * -1); margin-bottom: var(--space-md);">
+                    <img src="https://placehold.co/400x300?text=1.5KVA+Inverter" alt="1.5KVA Inverter"
+                        style="width: 100%; height: 200px; object-fit: cover; border-radius: var(--radius-lg) var(--radius-lg) 0 0;">
+                    <span
+                        style="position: absolute; top: 1rem; left: 1rem; background: var(--primary-light); color: var(--primary); padding: 4px 12px; border-radius: 999px; font-size: 0.75rem; font-weight: 600;">Inverter</span>
+                </div>
+                <h3 style="font-size: 1.125rem; font-family: var(--font-heading);">1.5KVA Pure Sine Wave Inverter</h3>
+                <p class="muted"
+                    style="font-size: 0.875rem; -webkit-line-clamp: 2; display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden; height: 40px;">
+                    Powers essential appliances: fans, LED lights, small TVs, phone chargers. Perfect for 1-2 bedrooms.
+                </p>
+                <div style="display: flex; gap: 8px; margin-bottom: 1rem; font-size: 0.875rem;">
+                    <span
+                        style="background: var(--gray-1); padding: 4px 12px; border-radius: 4px; font-weight: 500;">1.5KVA</span>
+                    <span
+                        style="background: var(--gray-1); padding: 4px 12px; border-radius: 4px; font-weight: 500;">Pure
+                        Sine Wave</span>
+                </div>
+                <div class="text-primary" style="font-size: 1.25rem; font-weight: 700; margin-bottom: 1rem;">From
+                    ₦65,000</div>
+                <button class="btn btn-whatsapp btn-full"
+                    onclick="openProductWhatsApp('1.5KVA Pure Sine Wave Inverter')">
+                    Buy on WhatsApp
+                </button>
+            </div>
+
+            <!-- 5. 5KVA Hybrid Inverter -->
+            <div class="card product-card product-item reveal delay-100" data-category="inverters">
+                <div style="position: relative; margin: calc(var(--space-md) * -1); margin-bottom: var(--space-md);">
+                    <img src="https://placehold.co/400x300?text=5KVA+Inverter" alt="5KVA Hybrid Inverter"
+                        style="width: 100%; height: 200px; object-fit: cover; border-radius: var(--radius-lg) var(--radius-lg) 0 0;">
+                    <span
+                        style="position: absolute; top: 1rem; left: 1rem; background: var(--primary-light); color: var(--primary); padding: 4px 12px; border-radius: 999px; font-size: 0.75rem; font-weight: 600;">Inverter</span>
+                    <span
+                        style="position: absolute; top: 1rem; right: 1rem; background: var(--accent); color: var(--white); padding: 4px 12px; border-radius: 999px; font-size: 0.75rem; font-weight: 600;">Best
+                        Seller</span>
+                </div>
+                <h3 style="font-size: 1.125rem; font-family: var(--font-heading);">5KVA Hybrid Solar Inverter</h3>
+                <p class="muted"
+                    style="font-size: 0.875rem; -webkit-line-clamp: 2; display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden; height: 40px;">
+                    Runs a full 3-bedroom home. Auto-switches between solar, battery, and PHCN.</p>
+                <div style="display: flex; gap: 8px; margin-bottom: 1rem; font-size: 0.875rem;">
+                    <span
+                        style="background: var(--gray-1); padding: 4px 12px; border-radius: 4px; font-weight: 500;">5KVA</span>
+                    <span
+                        style="background: var(--gray-1); padding: 4px 12px; border-radius: 4px; font-weight: 500;">Hybrid
+                        MPPT</span>
+                </div>
+                <div class="text-primary" style="font-size: 1.25rem; font-weight: 700; margin-bottom: 1rem;">From
+                    ₦185,000</div>
+                <button class="btn btn-whatsapp btn-full" onclick="openProductWhatsApp('5KVA Hybrid Solar Inverter')">
+                    Buy on WhatsApp
+                </button>
+            </div>
+
+            <!-- 6. 10KVA 3-Phase Inverter -->
+            <div class="card product-card product-item reveal delay-200" data-category="inverters">
+                <div style="position: relative; margin: calc(var(--space-md) * -1); margin-bottom: var(--space-md);">
+                    <img src="https://placehold.co/400x300?text=10KVA+Inverter" alt="10KVA 3-Phase Inverter"
+                        style="width: 100%; height: 200px; object-fit: cover; border-radius: var(--radius-lg) var(--radius-lg) 0 0;">
+                    <span
+                        style="position: absolute; top: 1rem; left: 1rem; background: var(--primary-light); color: var(--primary); padding: 4px 12px; border-radius: 999px; font-size: 0.75rem; font-weight: 600;">Inverter</span>
+                </div>
+                <h3 style="font-size: 1.125rem; font-family: var(--font-heading);">10KVA Three-Phase Inverter</h3>
+                <p class="muted"
+                    style="font-size: 0.875rem; -webkit-line-clamp: 2; display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden; height: 40px;">
+                    For offices, schools, and large businesses. Handles heavy loads including ACs and pumps.</p>
+                <div style="display: flex; gap: 8px; margin-bottom: 1rem; font-size: 0.875rem;">
+                    <span
+                        style="background: var(--gray-1); padding: 4px 12px; border-radius: 4px; font-weight: 500;">10KVA</span>
+                    <span
+                        style="background: var(--gray-1); padding: 4px 12px; border-radius: 4px; font-weight: 500;">3-Phase</span>
+                </div>
+                <div class="text-primary" style="font-size: 1.25rem; font-weight: 700; margin-bottom: 1rem;">From
+                    ₦420,000</div>
+                <button class="btn btn-whatsapp btn-full" onclick="openProductWhatsApp('10KVA Three-Phase Inverter')">
+                    Buy on WhatsApp
+                </button>
+            </div>
+<!-- 7. 200Ah Tubular Battery -->
+<div class="card product-card product-item reveal" data-category="batteries">
+    <div style="position: relative; margin: calc(var(--space-md) * -1); margin-bottom: var(--space-md);">
+        <img src="https://placehold.co/400x300?text=200Ah+Tubular" alt="200Ah Tubular Battery"
+            style="width: 100%; height: 200px; object-fit: cover; border-radius: var(--radius-lg) var(--radius-lg) 0 0;">
+        <span
+            style="position: absolute; top: 1rem; left: 1rem; background: var(--primary-light); color: var(--primary); padding: 4px 12px; border-radius: 999px; font-size: 0.75rem; font-weight: 600;">Battery</span>
+    </div>
+    <h3 style="font-size: 1.125rem; font-family: var(--font-heading);">200Ah Tubular Battery</h3>
+    <p class="muted"
+        style="font-size: 0.875rem; -webkit-line-clamp: 2; display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden; height: 40px;">
+        Reliable, time-tested deep cycle tubular battery for overnight power storage.</p>
+    <div style="display: flex; gap: 8px; margin-bottom: 1rem; font-size: 0.875rem;">
+        <span style="background: var(--gray-1); padding: 4px 12px; border-radius: 4px; font-weight: 500;">200Ah</span>
+        <span style="background: var(--gray-1); padding: 4px 12px; border-radius: 4px; font-weight: 500;">Deep
+            Cycle</span>
+    </div>
+    <div class="text-primary" style="font-size: 1.25rem; font-weight: 700; margin-bottom: 1rem;">From ₦95,000</div>
+    <button class="btn btn-whatsapp btn-full" onclick="openProductWhatsApp('200Ah Tubular Battery')">
+        Buy on WhatsApp
+    </button>
+</div>
+
+<!-- 8. 200Ah Lithium Battery (Already in index mostly, but this is the products page) -->
+<div class="card product-card product-item reveal delay-100" data-category="batteries">
+    <div style="position: relative; margin: calc(var(--space-md) * -1); margin-bottom: var(--space-md);">
+        <img src="https://placehold.co/400x300?text=Lithium+Battery" alt="200Ah Lithium Battery"
+            style="width: 100%; height: 200px; object-fit: cover; border-radius: var(--radius-lg) var(--radius-lg) 0 0;">
+        <span
+            style="position: absolute; top: 1rem; left: 1rem; background: var(--primary-light); color: var(--primary); padding: 4px 12px; border-radius: 999px; font-size: 0.75rem; font-weight: 600;">Battery</span>
+        <span
+            style="position: absolute; top: 1rem; right: 1rem; background: var(--accent); color: var(--white); padding: 4px 12px; border-radius: 999px; font-size: 0.75rem; font-weight: 600;">Recommended</span>
+    </div>
+    <h3 style="font-size: 1.125rem; font-family: var(--font-heading);">200Ah Lithium LiFePO4 Battery</h3>
+    <p class="muted"
+        style="font-size: 0.875rem; -webkit-line-clamp: 2; display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden; height: 40px;">
+        10-year lifespan. Zero maintenance. Charges 3x faster than tubular batteries.</p>
+    <div style="display: flex; gap: 8px; margin-bottom: 1rem; font-size: 0.875rem;">
+        <span style="background: var(--gray-1); padding: 4px 12px; border-radius: 4px; font-weight: 500;">200Ah</span>
+        <span style="background: var(--gray-1); padding: 4px 12px; border-radius: 4px; font-weight: 500;">Lithium</span>
+    </div>
+    <div class="text-primary" style="font-size: 1.25rem; font-weight: 700; margin-bottom: 1rem;">From ₦280,000</div>
+    <button class="btn btn-whatsapp btn-full" onclick="openProductWhatsApp('200Ah Lithium LiFePO4 Battery')">
+        Buy on WhatsApp
+    </button>
+</div>
+
+<!-- 9. Starter Home Package -->
+<div class="card product-card product-item reveal delay-200" data-category="packages">
+    <div style="position: relative; margin: calc(var(--space-md) * -1); margin-bottom: var(--space-md);">
+        <img src="https://placehold.co/400x300?text=Starter+Package" alt="Starter Home Package"
+            style="width: 100%; height: 200px; object-fit: cover; border-radius: var(--radius-lg) var(--radius-lg) 0 0;">
+        <span
+            style="position: absolute; top: 1rem; left: 1rem; background: var(--primary-light); color: var(--primary); padding: 4px 12px; border-radius: 999px; font-size: 0.75rem; font-weight: 600;">Package</span>
+    </div>
+    <h3 style="font-size: 1.125rem; font-family: var(--font-heading);">Starter Home Package</h3>
+    <p class="muted"
+        style="font-size: 0.875rem; -webkit-line-clamp: 2; display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden; height: 40px;">
+        2x300W Panels, 1.5KVA Inverter, 1x200Ah Tubular Battery. Perfect for 1-2 bedrooms.</p>
+    <div style="display: flex; gap: 8px; margin-bottom: 1rem; font-size: 0.875rem;">
+        <span style="background: var(--gray-1); padding: 4px 12px; border-radius: 4px; font-weight: 500;">Fully
+            Installed</span>
+    </div>
+    <div class="text-primary" style="font-size: 1.25rem; font-weight: 700; margin-bottom: 1rem;">₦320,000</div>
+    <button class="btn btn-whatsapp btn-full" onclick="openProductWhatsApp('Starter Home Package')">
+        Buy on WhatsApp
+    </button>
+</div>
+
+<!-- 10. Family Home Package -->
+<div class="card product-card product-item reveal" data-category="packages">
+    <div style="position: relative; margin: calc(var(--space-md) * -1); margin-bottom: var(--space-md);">
+        <img src="https://placehold.co/400x300?text=Family+Package" alt="Family Home Package"
+            style="width: 100%; height: 200px; object-fit: cover; border-radius: var(--radius-lg) var(--radius-lg) 0 0;">
+        <span
+            style="position: absolute; top: 1rem; left: 1rem; background: var(--primary-light); color: var(--primary); padding: 4px 12px; border-radius: 999px; font-size: 0.75rem; font-weight: 600;">Package</span>
+        <span
+            style="position: absolute; top: 1rem; right: 1rem; background: var(--accent); color: var(--white); padding: 4px 12px; border-radius: 999px; font-size: 0.75rem; font-weight: 600;">Most
+            Popular</span>
+    </div>
+    <h3 style="font-size: 1.125rem; font-family: var(--font-heading);">Family Home Package</h3>
+    <p class="muted"
+        style="font-size: 0.875rem; -webkit-line-clamp: 2; display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden; height: 40px;">
+        6x400W Panels, 5KVA Hybrid Inverter, 2xLithium Batteries. For 3-4 bedroom homes.</p>
+    <div style="display: flex; gap: 8px; margin-bottom: 1rem; font-size: 0.875rem;">
+        <span style="background: var(--gray-1); padding: 4px 12px; border-radius: 4px; font-weight: 500;">Fully
+            Installed</span>
+    </div>
+    <div class="text-primary" style="font-size: 1.25rem; font-weight: 700; margin-bottom: 1rem;">₦780,000</div>
+    <button class="btn btn-whatsapp btn-full" onclick="openProductWhatsApp('Family Home Package')">
+        Buy on WhatsApp
+    </button>
+</div>
+
+<!-- 11. SME Business Package -->
+<div class="card product-card product-item reveal delay-100" data-category="packages">
+    <div style="position: relative; margin: calc(var(--space-md) * -1); margin-bottom: var(--space-md);">
+        <img src="https://placehold.co/400x300?text=SME+Package" alt="SME Business Package"
+            style="width: 100%; height: 200px; object-fit: cover; border-radius: var(--radius-lg) var(--radius-lg) 0 0;">
+        <span
+            style="position: absolute; top: 1rem; left: 1rem; background: var(--primary-light); color: var(--primary); padding: 4px 12px; border-radius: 999px; font-size: 0.75rem; font-weight: 600;">Package</span>
+    </div>
+    <h3 style="font-size: 1.125rem; font-family: var(--font-heading);">SME Business Package</h3>
+    <p class="muted"
+        style="font-size: 0.875rem; -webkit-line-clamp: 2; display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden; height: 40px;">
+        20x550W Panels, 10KVA Inverter, 4xLithium Batteries. Powers offices, servers, salons.</p>
+    <div style="display: flex; gap: 8px; margin-bottom: 1rem; font-size: 0.875rem;">
+        <span style="background: var(--gray-1); padding: 4px 12px; border-radius: 4px; font-weight: 500;">Fully
+            Installed</span>
+    </div>
+    <div class="text-primary" style="font-size: 1.25rem; font-weight: 700; margin-bottom: 1rem;">From ₦1,800,000</div>
+    <button class="btn btn-whatsapp btn-full" onclick="openProductWhatsApp('SME Business Package')">
+        Buy on WhatsApp
+    </button>
+</div>
+
+<!-- 12. Solar Mounting Structure -->
+<div class="card product-card product-item reveal delay-200" data-category="accessories">
+    <div style="position: relative; margin: calc(var(--space-md) * -1); margin-bottom: var(--space-md);">
+        <img src="https://placehold.co/400x300?text=Mounting+Structure" alt="Solar Mounting Structure"
+            style="width: 100%; height: 200px; object-fit: cover; border-radius: var(--radius-lg) var(--radius-lg) 0 0;">
+        <span
+            style="position: absolute; top: 1rem; left: 1rem; background: var(--primary-light); color: var(--primary); padding: 4px 12px; border-radius: 999px; font-size: 0.75rem; font-weight: 600;">Accessories</span>
+    </div>
+    <h3 style="font-size: 1.125rem; font-family: var(--font-heading);">Solar Mounting Structure</h3>
+    <p class="muted"
+        style="font-size: 0.875rem; -webkit-line-clamp: 2; display: -webkit-box; -webkit-box-orient: vertical; overflow: hidden; height: 40px;">
+        Galvanized steel mounting frames built for Lagos weather. Adjustable tilt angle.</p>
+    <div style="display: flex; gap: 8px; margin-bottom: 1rem; font-size: 0.875rem;">
+        <span style="background: var(--gray-1); padding: 4px 12px; border-radius: 4px; font-weight: 500;">Rooftop</span>
+    </div>
+    <div class="text-primary" style="font-size: 1.25rem; font-weight: 700; margin-bottom: 1rem;">₦12,000 / panel</div>
+    <button class="btn btn-whatsapp btn-full" onclick="openProductWhatsApp('Solar Mounting Structure')">
+        Buy on WhatsApp
+    </button>
+</div>
+
+</div>
+</section>
+
+<!-- Sticky CTA Side Panel Placeholder (Desktop only typically, keeping it simple as a banner here or sticky widget) -->
+<a href="https://wa.me/2348155114430?text=I'm%20not%20sure%20what%20I%20need.%20Can%20you%20help?"
+    class="floating-whatsapp" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24">
+        <path
+            d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51a12.8 12.8 0 0 0-.57-.01c-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z" />
+    </svg>
+    <span class="tooltip">Not sure what you need?</span>
+</a>
+
+<!-- Footer -->
+<footer class="footer">
+    <div class="container">
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <a href="index.html" class="brand" style="color: var(--white);">
+                    <svg viewBox="0 0 24 24" stroke="currentColor" stroke-width="2" stroke-linecap="round"
+                        stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="5"></circle>
+                        <line x1="12" y1="1" x2="12" y2="3"></line>
+                        <line x1="12" y1="21" x2="12" y2="23"></line>
+                        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                        <line x1="1" y1="12" x2="3" y2="12"></line>
+                        <line x1="21" y1="12" x2="23" y2="12"></line>
+                        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                    </svg>
+                    <span class="sk">SK</span> Solar
+                </a>
+                <p style="font-weight: 500; font-size: 1.125rem; color: var(--gray-3);">"Your Power. Your Terms."</p>
+                <p>Lagos's trusted solar energy partner — cutting generator dependency one home at a time.</p>
+            </div>
+
+            <div>
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="products.html">Products</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4>Contact Info</h4>
+                <ul style="color: var(--gray-3);">
+                    <li style="display: flex; gap: 8px;"><span style="flex-shrink: 0;">📍</span> 6A Hinderer Street,
+                        Apapa GRA, Lagos State</li>
+                    <li style="display: flex; gap: 8px;"><span style="flex-shrink: 0;">📞</span> 08155114430</li>
+                    <li style="display: flex; gap: 8px;"><span style="flex-shrink: 0;">🕐</span> Mon – Sat: 8:00 AM –
+                        6:00 PM</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <div>&copy; 2025 SK Solar. All rights reserved.</div>
+            <div>Powered by clean energy ☀️</div>
+        </div>
+    </div>
+</footer>
+
+<!-- Scripts -->
+<script src="js/main.js"></script>
+</body>
+
+</html>
